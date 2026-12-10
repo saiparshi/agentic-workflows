@@ -1,0 +1,7 @@
+openai
+numpy
+scikit-learn
+python-dotenv
+pydantic
+pandas
+tiktoken
